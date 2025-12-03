@@ -1,0 +1,5 @@
+opencv-contrib-python==5.1.0.95
+numpy==2.5.5
+matplotlib==3.11.2
+nbformat==5.11.1
+ipykernel==7.4.0
